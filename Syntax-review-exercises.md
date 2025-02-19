@@ -1,6 +1,6 @@
 # Printable syntax challenge #1
 
-Ik heb hier exercises gedaan waar ik ging oefenen met syntax. 
+Ik heb hier exercises gedaan waar ik ging oefenen met syntax. Er was aanbevolen dat ik je op papier dit beter kon leren, dus heb ik het in mijn schrift gemaakt.
 
 De challenge:
 * [Printable syntax challenge #1](https://storage.googleapis.com/learn-programming-syntax/syntax-1.pdf)
